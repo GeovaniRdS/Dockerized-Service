@@ -1,0 +1,23 @@
+{
+  "name": "dockerized-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeovaniRdS/Dockerized-Service.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GeovaniRdS/Dockerized-Service/issues"
+  },
+  "homepage": "https://github.com/GeovaniRdS/Dockerized-Service#readme",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1"
+  }
+}
